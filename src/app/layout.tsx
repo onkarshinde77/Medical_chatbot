@@ -25,10 +25,10 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body antialiased">
+      <body className="font-body antialiased bg-gradient-to-br from-blue-100 to-rose-100 dark:from-gray-900 dark:to-slate-800">
         <SidebarProvider>
           <AppSidebar />
-          <SidebarInset className="flex flex-col">
+          <SidebarInset className="flex flex-col bg-transparent">
             <AppHeader />
             <main className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8">
               {children}
