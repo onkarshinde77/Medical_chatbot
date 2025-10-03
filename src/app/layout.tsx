@@ -25,7 +25,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body antialiased bg-gradient-to-br from-blue-100 to-rose-100 dark:from-gray-900 dark:to-slate-800">
+      <body className="font-body antialiased bg-gradient-to-br from-blue-50 via-blue-100 to-cyan-100 dark:from-gray-900 dark:to-blue-900">
         <SidebarProvider>
           <AppSidebar />
           <SidebarInset className="flex flex-col bg-transparent">
