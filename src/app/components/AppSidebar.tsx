@@ -16,7 +16,7 @@ export default function AppSidebar() {
   const pathname = usePathname();
 
   return (
-    <Sidebar className="bg-white/70 backdrop-blur-sm dark:bg-slate-900/70">
+    <Sidebar className="bg-sidebar">
       <SidebarHeader>
         <Logo />
       </SidebarHeader>

@@ -13,7 +13,7 @@ export default function AppHeader() {
   const title = currentItem ? currentItem.label : 'Health Assistant';
 
   return (
-    <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-white/50 backdrop-blur-sm px-4 sm:h-16 sm:px-6 dark:bg-slate-900/50">
+    <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-transparent px-4 sm:h-16 sm:px-6">
       <SidebarTrigger className="md:hidden" />
       <h1 className="text-lg font-semibold md:text-xl">{title}</h1>
     </header>
